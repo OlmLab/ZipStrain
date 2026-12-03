@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.1
+
+Documentation and citation release. Analysis behavior and data formats are
+unchanged from 2.0.0. The optional Rust profiler remains at 0.2.0.
+
+- Add a reproducible recombination-mosaics tutorial with simulated strains, planted blocks, read simulation, analysis scripts, and figures showing detection limits and mixed-population effects.
+- Add an interactive explorer for the tutorial's observed mismatches, with controls for mosaic-model parameters and links from the guide to example settings.
+- Update the tutorial, API reference, expected-output guide, and CLI manual for the V2 gene catalog, selection inputs, output schemas, and pair analyses.
+- Correct CLI help for `gene_selection`: comparison tables store `dN`, `dS`, `pN`, and `pS`; add ratios with `zipstrain.gene_info.with_selection_ratios`.
+- Update installation examples, Nextflow/container pins, and citation metadata to 2.0.1. Publish this release after enabling the repository's Zenodo integration so its source snapshot can receive a software DOI.
+
 ## 2.0.0
 
 First stable ZipStrain 2 release, consolidating both public betas. Core analysis
