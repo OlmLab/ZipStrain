@@ -1,0 +1,1748 @@
+{
+  "suite_version": 2,
+  "quick": false,
+  "series": "release",
+  "version": "2.0.1",
+  "revision": "6500627c0d9d4275ece37e4df1157e92bdb6f79b",
+  "measured_at": "2026-12-03T21:16:03.612625+00:00",
+  "environment": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "threads": 2,
+    "python": "3.12.16",
+    "polars": "1.41.0",
+    "numpy": "2.5.5",
+    "h5py": "3.16.0",
+    "runner_image": "20261129.29.1"
+  },
+  "cases": [
+    {
+      "layout": "single",
+      "metric_set": "genome",
+      "method": "table",
+      "allele_integration": null,
+      "genomes": 1,
+      "bases_per_genome": 120000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.658255117000003,
+            "peak_rss_bytes": 297033728
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3739434370000012,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.3614001689999995,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.35977915599999477,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.363548392999995,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.37439010100000303,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.360905362000004,
+              "peak_rss_bytes": 297033728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.5305181069999989,
+            "peak_rss_bytes": 297033728
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3671662439999963,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.3714940349999978,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3651483909999982,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.36840221199999945,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.3908116160000006,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.39060107999999616,
+              "peak_rss_bytes": 297033728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.5665562920000013,
+            "peak_rss_bytes": 297033728
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.4012439950000015,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.37423153200000314,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3693571220000109,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.37110354399999324,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.368957831000003,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.3677766450000064,
+              "peak_rss_bytes": 297033728
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "metric_set": "mixed",
+      "method": "table",
+      "allele_integration": null,
+      "genomes": 1,
+      "bases_per_genome": 120000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.5724675969999993,
+            "peak_rss_bytes": 297033728
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3616616179999994,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.3685430580000002,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3726080910000036,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.37009424099998967,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.3765597219999961,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.3821257210000084,
+              "peak_rss_bytes": 297033728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.5482882040000021,
+            "peak_rss_bytes": 297033728
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3789125139999925,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.37630187399999215,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3664441160000109,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.37338382700001205,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.3753086589999981,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.3779359540000087,
+              "peak_rss_bytes": 297033728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.5459453480000036,
+            "peak_rss_bytes": 297033728
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.47810653399999126,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.4145006370000033,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3877426049999997,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.460230738000007,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.422308024000003,
+              "peak_rss_bytes": 297033728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.47700532199999657,
+              "peak_rss_bytes": 297033728
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "metric_set": "selection",
+      "method": "table",
+      "allele_integration": "consensus",
+      "genomes": 1,
+      "bases_per_genome": 120000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 1.4377172349999938,
+            "peak_rss_bytes": 349589504
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7501687919999966,
+              "peak_rss_bytes": 310808576
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.751104650000002,
+              "peak_rss_bytes": 311713792
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7264691769999985,
+              "peak_rss_bytes": 311201792
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7362455309999945,
+              "peak_rss_bytes": 310992896
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7872328969999955,
+              "peak_rss_bytes": 310222848
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.8233097769999915,
+              "peak_rss_bytes": 310132736
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.9766029110000005,
+            "peak_rss_bytes": 339513344
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7680037459999909,
+              "peak_rss_bytes": 311881728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7355814169999917,
+              "peak_rss_bytes": 310857728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7281372989999966,
+              "peak_rss_bytes": 310542336
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7379226909999943,
+              "peak_rss_bytes": 312471552
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.716084133999999,
+              "peak_rss_bytes": 310439936
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7051171190000076,
+              "peak_rss_bytes": 309854208
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.8586049760000094,
+            "peak_rss_bytes": 347987968
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7225876360000001,
+              "peak_rss_bytes": 311848960
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7178608060000045,
+              "peak_rss_bytes": 313479168
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7156494200000054,
+              "peak_rss_bytes": 310595584
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7097697570000037,
+              "peak_rss_bytes": 311013376
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7069535520000017,
+              "peak_rss_bytes": 308985856
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7077366799999965,
+              "peak_rss_bytes": 308916224
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "metric_set": "selection",
+      "method": "matrix",
+      "allele_integration": "consensus",
+      "genomes": 1,
+      "bases_per_genome": 120000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.9860055940000052,
+            "peak_rss_bytes": 385175552
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.8684007079999958,
+              "peak_rss_bytes": 371642368
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.8665904749999953,
+              "peak_rss_bytes": 371482624
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.8881996620000052,
+              "peak_rss_bytes": 371965952
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.8863404089999989,
+              "peak_rss_bytes": 371896320
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9149609159999983,
+              "peak_rss_bytes": 371773440
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.9873306630000087,
+              "peak_rss_bytes": 372158464
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 1.0136316709999988,
+            "peak_rss_bytes": 384966656
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.971759892999998,
+              "peak_rss_bytes": 371675136
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9769961169999988,
+              "peak_rss_bytes": 371765248
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.9075259700000089,
+              "peak_rss_bytes": 372301824
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.8832026449999972,
+              "peak_rss_bytes": 371781632
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9142277880000051,
+              "peak_rss_bytes": 372236288
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.8900183989999988,
+              "peak_rss_bytes": 371736576
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.9832085160000048,
+            "peak_rss_bytes": 384409600
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.8768358500000062,
+              "peak_rss_bytes": 371724288
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9061325290000042,
+              "peak_rss_bytes": 371699712
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.8721695039999986,
+              "peak_rss_bytes": 372191232
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.8800609549999905,
+              "peak_rss_bytes": 371646464
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.869417858999995,
+              "peak_rss_bytes": 371970048
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.8494982590000006,
+              "peak_rss_bytes": 372166656
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "metric_set": "selection",
+      "method": "table",
+      "allele_integration": "weighted",
+      "genomes": 1,
+      "bases_per_genome": 120000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.8536417110000087,
+            "peak_rss_bytes": 339714048
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7087561489999956,
+              "peak_rss_bytes": 310837248
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7142649950000077,
+              "peak_rss_bytes": 313204736
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7180851810000064,
+              "peak_rss_bytes": 310206464
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7170781960000028,
+              "peak_rss_bytes": 312864768
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7046478649999983,
+              "peak_rss_bytes": 309559296
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7143427270000018,
+              "peak_rss_bytes": 309473280
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.852327858999999,
+            "peak_rss_bytes": 343998464
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7242906240000053,
+              "peak_rss_bytes": 311123968
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7246646260000063,
+              "peak_rss_bytes": 311885824
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7322454340000064,
+              "peak_rss_bytes": 310861824
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7109530820000032,
+              "peak_rss_bytes": 310665216
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7318518019999942,
+              "peak_rss_bytes": 310476800
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.722901395000008,
+              "peak_rss_bytes": 310288384
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.8545502479999953,
+            "peak_rss_bytes": 345677824
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7184290510000011,
+              "peak_rss_bytes": 311275520
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7202295139999961,
+              "peak_rss_bytes": 311463936
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7046745770000058,
+              "peak_rss_bytes": 310849536
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7095269619999982,
+              "peak_rss_bytes": 311406592
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7188328740000003,
+              "peak_rss_bytes": 309579776
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7174887310000031,
+              "peak_rss_bytes": 308486144
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "metric_set": "selection",
+      "method": "matrix",
+      "allele_integration": "weighted",
+      "genomes": 1,
+      "bases_per_genome": 120000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.9554323680000039,
+            "peak_rss_bytes": 384167936
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.8774148069999939,
+              "peak_rss_bytes": 371810304
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.8910558800000103,
+              "peak_rss_bytes": 372408320
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.8697912350000081,
+              "peak_rss_bytes": 371359744
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.872827989000001,
+              "peak_rss_bytes": 371535872
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.8864280249999865,
+              "peak_rss_bytes": 371884032
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.8504508580000163,
+              "peak_rss_bytes": 371507200
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.9802764679999996,
+            "peak_rss_bytes": 383410176
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.8967932470000051,
+              "peak_rss_bytes": 371429376
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9238679430000047,
+              "peak_rss_bytes": 370900992
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.8726393440000209,
+              "peak_rss_bytes": 371146752
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.8618875090000131,
+              "peak_rss_bytes": 371642368
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.8828274429999965,
+              "peak_rss_bytes": 371851264
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.8751185680000049,
+              "peak_rss_bytes": 371560448
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.9506938739999953,
+            "peak_rss_bytes": 384626688
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.8875105510000196,
+              "peak_rss_bytes": 371802112
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.8684441310000182,
+              "peak_rss_bytes": 371359744
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.8648202490000187,
+              "peak_rss_bytes": 371118080
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.9070409290000043,
+              "peak_rss_bytes": 371433472
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.8598968489999947,
+              "peak_rss_bytes": 372342784
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.849753872000008,
+              "peak_rss_bytes": 371576832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "multiple",
+      "metric_set": "genome",
+      "method": "table",
+      "allele_integration": null,
+      "genomes": 8,
+      "bases_per_genome": 30000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.5717824270000165,
+            "peak_rss_bytes": 328396800
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3764696930000184,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.37044770399998583,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.37640155100001493,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.37183833599999616,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.37905576299999666,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.37792141099998844,
+              "peak_rss_bytes": 324169728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.6172367300000019,
+            "peak_rss_bytes": 328953856
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3724431560000028,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.37826955999997836,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3767104549999942,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.38392745699999864,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.3874168309999959,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.38507871400000226,
+              "peak_rss_bytes": 324169728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.5594312209999828,
+            "peak_rss_bytes": 327086080
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3810395680000056,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.37949130799998443,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.37316409899997893,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.37135318599999323,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.37345351499999424,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.37150826799998526,
+              "peak_rss_bytes": 324169728
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "multiple",
+      "metric_set": "mixed",
+      "method": "table",
+      "allele_integration": null,
+      "genomes": 8,
+      "bases_per_genome": 30000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.5775173190000089,
+            "peak_rss_bytes": 339304448
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3830856049999909,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.37687132099998166,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.38226058399999374,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.37519916199997283,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.3791318439999998,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.39011500300000534,
+              "peak_rss_bytes": 324169728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.5927188459999968,
+            "peak_rss_bytes": 330080256
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.38749588400000334,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.384092054000007,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.39015658599998915,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.39432123999998225,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.38908488300000954,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.3974459490000015,
+              "peak_rss_bytes": 324169728
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.6036173389999817,
+            "peak_rss_bytes": 331436032
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.3963438119999978,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.39172066899999436,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.3981902289999937,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.4037775229999738,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.3938048130000027,
+              "peak_rss_bytes": 324169728
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.43827535299999454,
+              "peak_rss_bytes": 324169728
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "multiple",
+      "metric_set": "selection",
+      "method": "table",
+      "allele_integration": "consensus",
+      "genomes": 8,
+      "bases_per_genome": 30000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.9643633070000135,
+            "peak_rss_bytes": 394420224
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7653194970000072,
+              "peak_rss_bytes": 354549760
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7692665659999989,
+              "peak_rss_bytes": 353832960
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7259579059999908,
+              "peak_rss_bytes": 355373056
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7545582729999865,
+              "peak_rss_bytes": 355282944
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7241713049999987,
+              "peak_rss_bytes": 357212160
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7315084709999837,
+              "peak_rss_bytes": 355934208
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.9311263620000148,
+            "peak_rss_bytes": 395911168
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7144001530000139,
+              "peak_rss_bytes": 354091008
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7207878899999969,
+              "peak_rss_bytes": 354304000
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7602401540000017,
+              "peak_rss_bytes": 354394112
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7202759609999987,
+              "peak_rss_bytes": 354791424
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7150297909999779,
+              "peak_rss_bytes": 356188160
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7558298630000024,
+              "peak_rss_bytes": 356253696
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 1.0569702319999976,
+            "peak_rss_bytes": 386473984
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7454356590000089,
+              "peak_rss_bytes": 353611776
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7196510840000201,
+              "peak_rss_bytes": 354140160
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7224988470000255,
+              "peak_rss_bytes": 355086336
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7225419319999844,
+              "peak_rss_bytes": 354136064
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.704012299999988,
+              "peak_rss_bytes": 354791424
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7103901730000075,
+              "peak_rss_bytes": 355295232
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "multiple",
+      "metric_set": "selection",
+      "method": "matrix",
+      "allele_integration": "consensus",
+      "genomes": 8,
+      "bases_per_genome": 30000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 1.328787014999989,
+            "peak_rss_bytes": 393875456
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.967009872999995,
+              "peak_rss_bytes": 383930368
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9637844860000087,
+              "peak_rss_bytes": 383397888
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.953097434,
+              "peak_rss_bytes": 383885312
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.9395016720000058,
+              "peak_rss_bytes": 383377408
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9444939819999831,
+              "peak_rss_bytes": 383291392
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 1.1080427370000052,
+              "peak_rss_bytes": 384032768
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 1.1498137130000146,
+            "peak_rss_bytes": 392826880
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 1.0090773310000145,
+              "peak_rss_bytes": 383275008
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9310014200000012,
+              "peak_rss_bytes": 382427136
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.9695419859999959,
+              "peak_rss_bytes": 384012288
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 1.003344472000009,
+              "peak_rss_bytes": 382676992
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9682359600000154,
+              "peak_rss_bytes": 384679936
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.9261186640000005,
+              "peak_rss_bytes": 383352832
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 1.276974540999987,
+            "peak_rss_bytes": 391786496
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.9819878309999979,
+              "peak_rss_bytes": 383115264
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.957861467000015,
+              "peak_rss_bytes": 383287296
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 1.0684534099999894,
+              "peak_rss_bytes": 384061440
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.9387191649999806,
+              "peak_rss_bytes": 383819776
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.949678299999988,
+              "peak_rss_bytes": 384094208
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.9523896179999838,
+              "peak_rss_bytes": 382926848
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "multiple",
+      "metric_set": "selection",
+      "method": "table",
+      "allele_integration": "weighted",
+      "genomes": 8,
+      "bases_per_genome": 30000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 0.9231427150000115,
+            "peak_rss_bytes": 388702208
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7232997229999967,
+              "peak_rss_bytes": 353587200
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7295640750000132,
+              "peak_rss_bytes": 354643968
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7181629460000067,
+              "peak_rss_bytes": 354078720
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7332592329999841,
+              "peak_rss_bytes": 354414592
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7149788410000042,
+              "peak_rss_bytes": 354320384
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.728281992999996,
+              "peak_rss_bytes": 354013184
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.9029025009999998,
+            "peak_rss_bytes": 396869632
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7159139990000085,
+              "peak_rss_bytes": 354373632
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7277399879999962,
+              "peak_rss_bytes": 353505280
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7136833339999953,
+              "peak_rss_bytes": 353787904
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7129470759999776,
+              "peak_rss_bytes": 353935360
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7123714800000016,
+              "peak_rss_bytes": 355414016
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7087643039999989,
+              "peak_rss_bytes": 353964032
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 0.8988825730000087,
+            "peak_rss_bytes": 390889472
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.7203799799999899,
+              "peak_rss_bytes": 354217984
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.7228962620000061,
+              "peak_rss_bytes": 354037760
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.7155700320000165,
+              "peak_rss_bytes": 356212736
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.7218250759999876,
+              "peak_rss_bytes": 354045952
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.7325299530000109,
+              "peak_rss_bytes": 354578432
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.7284475819999727,
+              "peak_rss_bytes": 354181120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "multiple",
+      "metric_set": "selection",
+      "method": "matrix",
+      "allele_integration": "weighted",
+      "genomes": 8,
+      "bases_per_genome": 30000,
+      "samples": 4,
+      "pairs": 6,
+      "runs": [
+        {
+          "collection": {
+            "seconds": 1.220685801000002,
+            "peak_rss_bytes": 392511488
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.9336043419999953,
+              "peak_rss_bytes": 383586304
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9241400059999876,
+              "peak_rss_bytes": 382771200
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.9312243070000079,
+              "peak_rss_bytes": 384204800
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.9288200879999806,
+              "peak_rss_bytes": 382984192
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9413857419999943,
+              "peak_rss_bytes": 382959616
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.949038938000001,
+              "peak_rss_bytes": 382046208
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 1.1529145700000072,
+            "peak_rss_bytes": 394588160
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.9534123319999992,
+              "peak_rss_bytes": 382615552
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.947801902000009,
+              "peak_rss_bytes": 383197184
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.9456834560000118,
+              "peak_rss_bytes": 383172608
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.9408405970000047,
+              "peak_rss_bytes": 382550016
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9301895190000096,
+              "peak_rss_bytes": 383877120
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.932256835000004,
+              "peak_rss_bytes": 382111744
+            }
+          ]
+        },
+        {
+          "collection": {
+            "seconds": 1.1663237859999924,
+            "peak_rss_bytes": 394383360
+          },
+          "isolated_pairs": [
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_01",
+              "seconds": 0.9721092039999917,
+              "peak_rss_bytes": 382955520
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_02",
+              "seconds": 0.9472534670000243,
+              "peak_rss_bytes": 383598592
+            },
+            {
+              "sample_1": "sample_00",
+              "sample_2": "sample_03",
+              "seconds": 0.9787848049999752,
+              "peak_rss_bytes": 383033344
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_02",
+              "seconds": 0.9206985990000192,
+              "peak_rss_bytes": 382787584
+            },
+            {
+              "sample_1": "sample_01",
+              "sample_2": "sample_03",
+              "seconds": 0.9368011949999868,
+              "peak_rss_bytes": 383717376
+            },
+            {
+              "sample_1": "sample_02",
+              "sample_2": "sample_03",
+              "seconds": 0.9559932219999894,
+              "peak_rss_bytes": 383037440
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
