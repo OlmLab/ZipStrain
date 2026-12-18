@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-Developed by Parsa Ghadermazi and the [Olm Lab](https://www.colorado.edu/lab/olm/), University of Colorado Boulder.
+Developed by Parsa Ghadermazi and the [Olm Lab](https://olmlab.colorado.edu/), University of Colorado Boulder.
 
 **Strain-level metagenomics in three commands:** ZipStrain maps reads, profiles them at single-nucleotide resolution, and compares samples by ANI to tell whether they share a strain.
 

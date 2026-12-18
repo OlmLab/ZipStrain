@@ -14,4 +14,4 @@ See links to the left for [installation instructions](./installation.md) and [tu
 
 Bugs reports and feature requests can be submitted through [GitHub](https://github.com/OlmLab/ZipStrain)
 
-ZipStrain was developed by [Parsa Ghadermazi](https://www.linkedin.com/in/parsa-ghadermazi/) in the [Olm Lab](https://www.colorado.edu/lab/olm/) at the University of Colorado Boulder.
+ZipStrain was developed by [Parsa Ghadermazi](https://www.linkedin.com/in/parsa-ghadermazi/) in the [Olm Lab](https://olmlab.colorado.edu/) at the University of Colorado Boulder.
