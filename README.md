@@ -83,6 +83,10 @@ zipstrain compare --profile-db profiles.csv -r compared
 
 Every run writes a `zipstrain_run.log` so you can tell if it is running, finished, or crashed. Prefer a pipeline? A [Nextflow implementation](https://olmlab.github.io/ZipStrain/usermanual/#nextflow-implementation) runs all of this end to end.
 
+## Running ZipStrain at scale
+
+If you want to run ZipStrain at scale, we suggest using [MetaTrawl](https://github.com/OlmLab/MetaTrawl). MetaTrawl manages ZipStrain workflows in a cluster-friendly way: starting from SRA run accessions or local reads, it handles reference selection, mapping, ZipStrain profiling, storage and pairwise comparisons. It can run stages locally or through Slurm, lets you add samples over time, and resumes from where it stopped after an interruption.
+
 ## Citation
 
 If you use ZipStrain in your research, please cite the preprint:
